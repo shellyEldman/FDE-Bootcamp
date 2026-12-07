@@ -22,6 +22,7 @@ sandbox/data/traffic.json
 sandbox/sponsor-report.md
 builds/
 .venv/
+.claude
 
 # go-live: restore points and the simulator log hold simulated customers and are never committed
 backups/
